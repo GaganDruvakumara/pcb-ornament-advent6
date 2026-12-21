@@ -1988,7 +1988,7 @@
 		(at 190.5 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "bbbae701-2fa4-4a4f-a8c4-c4cb507b5238")
+		(uuid "befc02bf-5ddd-45b0-8a55-7dc5e34a32ba")
 	)
 	(junction
 		(at 190.5 110.49)
@@ -2104,6 +2104,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 125.73) (xy 190.5 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4531e761-a5ad-4c46-a13c-ac1288b38e75")
+	)
+	(wire
+		(pts
 			(xy 82.55 86.36) (xy 87.63 86.36)
 		)
 		(stroke
@@ -2154,6 +2164,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 118.11) (xy 190.5 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e47a4bb-018b-4d41-a044-b77c093156ba")
+	)
+	(wire
+		(pts
 			(xy 87.63 101.6) (xy 97.79 101.6)
 		)
 		(stroke
@@ -2161,16 +2181,6 @@
 			(type default)
 		)
 		(uuid "8346e63a-17b1-40cf-9363-e106fb5d8a6a")
-	)
-	(wire
-		(pts
-			(xy 190.5 115.57) (xy 190.5 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f660d1c-d1ff-4b20-97ae-bdb0d77434f0")
 	)
 	(wire
 		(pts
@@ -2536,7 +2546,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Vishay_T93YA_Vertical"
 			(at 74.93 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -2651,7 +2661,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 186.69 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2741,7 +2751,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 186.69 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -2834,7 +2844,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "CD4017BE:N16"
 			(at 143.51 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -2955,7 +2965,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 186.69 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3045,7 +3055,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 186.69 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3205,7 +3215,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "1k"
 			(at 73.66 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3216,7 +3226,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 69.342 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -3451,7 +3461,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 186.69 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -3512,7 +3522,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 190.5 118.11 0)
+		(at 190.5 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3523,7 +3533,7 @@
 		(fields_autoplaced yes)
 		(uuid "75989615-b2d7-4d12-8716-669a8dc2cb39")
 		(property "Reference" "#PWR05"
-			(at 190.5 124.46 0)
+			(at 190.5 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3534,7 +3544,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 190.5 123.19 0)
+			(at 190.5 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3544,7 +3554,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 190.5 118.11 0)
+			(at 190.5 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3555,7 +3565,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 118.11 0)
+			(at 190.5 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3566,7 +3576,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 190.5 118.11 0)
+			(at 190.5 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3619,7 +3629,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 186.69 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3709,7 +3719,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 186.69 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -3799,7 +3809,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 186.69 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -3890,7 +3900,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 95.25 68.8848 0)
 			(hide yes)
 			(show_name no)
@@ -4047,7 +4057,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 186.69 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -4313,7 +4323,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 186.69 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -4367,6 +4377,88 @@
 			(project "pcb-ornament-advent6"
 				(path "/c354acb4-9d7a-4c8f-a0dc-f09a41537bab"
 					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 190.5 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fbc76e2c-350b-4b72-b5f7-83c159a4b2de")
+		(property "Reference" "R2"
+			(at 193.04 120.6499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470"
+			(at 193.04 123.1899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 188.722 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 190.5 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2f3d4fb9-1740-4640-8c5c-9d47dc2dfc05")
+		)
+		(pin "2"
+			(uuid "51e333a4-2174-4203-91f4-d0677637e47a")
+		)
+		(instances
+			(project "pcb-ornament-advent6"
+				(path "/c354acb4-9d7a-4c8f-a0dc-f09a41537bab"
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -4484,7 +4576,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D7.5mm_W2.5mm_P5.00mm"
 			(at 88.5952 101.6 0)
 			(hide yes)
 			(show_name no)
